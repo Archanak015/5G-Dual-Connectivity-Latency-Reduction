@@ -1,0 +1,9 @@
+Metric,Algorithm 1 (Basic DC),Algorithm 2 (CQI-Adaptive PDCP),Improvement
+Average Latency (ms),11.69,6.45,-44.79%
+Maximum Latency (ms),46.21,8.0,-82.69%
+Minimum Latency (ms),5.03,4.79,Lower
+Std Deviation (ms),10.15,0.86,Consistent
+Packet Delivery Ratio (%),97.34,100.0,Higher Reliability
+Packet Loss Count,8,0,Fewer Losses
+Avg Throughput (Mbps),0.997,1.292,Higher Throughput
+Resource Utilization (%),100.0,108.97,45.51% saved vs Always-On

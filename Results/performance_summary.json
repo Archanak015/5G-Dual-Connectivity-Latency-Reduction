@@ -1,0 +1,44 @@
+{
+  "parameters": {
+    "simulation_time_s": 30.0,
+    "carrier_frequency_ghz": 3.5,
+    "bandwidth_mhz": 100.0,
+    "mobility_speed_mps": 20.0,
+    "packet_size_bytes": 1024,
+    "packet_interval_ms": 100,
+    "total_packets": 301,
+    "cqi_threshold": 10
+  },
+  "algorithm1_basic_dc": {
+    "avg_latency_ms": 11.69,
+    "max_latency_ms": 46.21,
+    "min_latency_ms": 5.03,
+    "std_latency_ms": 10.15,
+    "packet_loss_count": 8,
+    "packet_delivery_ratio_pct": 97.34,
+    "avg_throughput_mbps": 0.997,
+    "resource_utilization_pct": 100.0
+  },
+  "algorithm2_cqi_adaptive_pdcp": {
+    "avg_latency_ms": 6.45,
+    "max_latency_ms": 8.0,
+    "min_latency_ms": 4.79,
+    "std_latency_ms": 0.86,
+    "packet_loss_count": 0,
+    "packet_delivery_ratio_pct": 100.0,
+    "avg_throughput_mbps": 1.292,
+    "duplicated_packets": 27,
+    "duplication_rate_pct": 8.97,
+    "resource_utilization_pct": 108.97
+  },
+  "always_on_duplication_baseline": {
+    "avg_latency_ms": 5.72,
+    "resource_utilization_pct": 200.0
+  },
+  "comparison": {
+    "latency_reduction_pct": 44.79,
+    "absolute_latency_improvement_ms": 5.24,
+    "max_latency_reduction_pct": 82.69,
+    "resource_saving_vs_always_on_pct": 45.51
+  }
+}
